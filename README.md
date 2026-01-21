@@ -1,0 +1,1 @@
+Era uma vez, um soldado chamado Gonçalo Losada, um soldado extremamente determinado a brincar com os seus amigos. Ele passava as noites a sonhar sobre jogar Minecraft com o jantar sigma, composto pelos melhores amigos: António Variações, Dino, Lahmee e até Pookie e seu apêndice quando apareciam.
