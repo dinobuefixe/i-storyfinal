@@ -1,1 +1,3 @@
 Era uma vez, um soldado chamado Gonçalo Losada, um soldado extremamente determinado a brincar com os seus amigos. Ele passava as noites a sonhar sobre jogar Minecraft com o jantar sigma, composto pelos melhores amigos: António Variações, Dino, Lahmee e até Pookie e seu apêndice quando apareciam.
+
+O Gonçalo adorava jogar, mas muitas vezes nem todos conseguiam, era complicado, a vida de soldado é dificil e nem todos conseguem acompanhar, embora os seus amigos serem todos DESEMPREGADOS, estavam sempre ocupados seja como for e Gonçalo sofria muito com isso. O pobre rapaz mandava-lhes pombas quase todos os dias mas um dia... Gonçalo desapareceu. Os amigos todos perceberam que o Gonçalo estava em apuros. Um dia sem a rola do Gonçalo?! NÃO PODIA ACONTECER! 
